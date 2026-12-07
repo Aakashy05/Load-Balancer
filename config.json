@@ -1,0 +1,16 @@
+{
+  "port": 8000,
+  "strategy": "least-connections",
+  "requestTimeoutMs": 10000,
+  "maxSocketsPerBackend": 256,
+  "circuitBreaker": {
+    "failureThreshold": 5,
+    "cooldownMs": 10000,
+    "halfOpenMaxRequests": 1
+  },
+  "backends": [
+    { "url": "http://localhost:3001", "weight": 1 },
+    { "url": "http://localhost:3002", "weight": 1 },
+    { "url": "http://localhost:3003", "weight": 1 }
+  ]
+}

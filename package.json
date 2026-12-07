@@ -1,0 +1,15 @@
+{
+  "name": "load-balancer",
+  "version": "1.0.0",
+  "description": "HTTP reverse proxy / load balancer in plain Node.js with least-connections, weighted round-robin, circuit breaking and latency metrics.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "backends": "node backends/start.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC"
+}
